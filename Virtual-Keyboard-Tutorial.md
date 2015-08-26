@@ -12,7 +12,7 @@
 * You can create virtual keyboard instance with options.
 
 | Name | Feature |
-|--|--|
+|----|----|
 | conatainer | A container element ID |
 | keyType | A type of keyboard |
 | functions | A index of function keys |
