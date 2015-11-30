@@ -79,7 +79,8 @@ var vkeyboard = new ne.component.VirtualKeyboard({
          key: function() { //run },         
          remove: function() { //run },
          getKeys: function() { //run }      
-     }
+     },
+     isClickOnly: ture // A option to decide to ignore touch event.
 });
 ```
 * This code will create virtual numeric keyboard.
