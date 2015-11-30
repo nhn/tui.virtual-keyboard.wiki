@@ -43,6 +43,7 @@
 |     | - key : A callback that is called when all keys are changed. |
 |     | - getKeys : A callback that is called when rearrange keys |
 |     | And you can register callback for every function keys by each key's name. |
+| isClickOnly | A option to ignore touch event in some environment |
 
 ```html
 <ul id="vkeyboard" class="lst_sub lst_keypad">
