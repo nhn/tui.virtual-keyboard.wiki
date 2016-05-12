@@ -54,7 +54,7 @@
 
 ```javascript
 // create
-var vkeyboard = new ne.component.VirtualKeyboard({
+var vkeyboard = new tui.component.VirtualKeyboard({
      container: 'vkeyboard', // Container element id
      keyType: 'number', // Keyboard type
      functions: { // function key index
